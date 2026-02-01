@@ -1,50 +1,53 @@
-using LocomotiveManagement.Web.Data;
-using Microsoft.AspNetCore.Identity;
-using Microsoft.EntityFrameworkCore;
+﻿using Microsoft.AspNetCore.Localization;
+using System.Globalization;
 
-namespace LocomotiveManagement.Web;
-public class Program
-    {
-    public static void Main(string[] args)
-        {
-        var builder = WebApplication.CreateBuilder(args);
+var builder = WebApplication.CreateBuilder(args);
 
-        // Add services to the container.
-        var connectionString = builder.Configuration.GetConnectionString("DefaultConnection") ?? throw new InvalidOperationException("Connection string 'DefaultConnection' not found.");
-        builder.Services.AddDbContext<ApplicationDbContext>(options =>
-            options.UseSqlServer(connectionString));
-        builder.Services.AddDatabaseDeveloperPageExceptionFilter();
+// Enable localization services (resources are embedded; no ResourcesPath needed)
+builder.Services.AddLocalization();
 
-        builder.Services.AddDefaultIdentity<IdentityUser>(options => options.SignIn.RequireConfirmedAccount = true)
-            .AddEntityFrameworkStores<ApplicationDbContext>();
-        builder.Services.AddControllersWithViews();
+// MVC with view and DataAnnotations localization
+builder.Services
+    .AddControllersWithViews()
+    .AddViewLocalization()
+    .AddDataAnnotationsLocalization();
 
-        var app = builder.Build();
+// Needed by language switcher partial to read current URL
+builder.Services.AddHttpContextAccessor();
 
-        // Configure the HTTP request pipeline.
-        if (app.Environment.IsDevelopment())
-            {
-            app.UseMigrationsEndPoint();
-            }
-        else
-            {
-            app.UseExceptionHandler("/Home/Error");
-            // The default HSTS value is 30 days. You may want to change this for production scenarios, see https://aka.ms/aspnetcore-hsts.
-            app.UseHsts();
-            }
+var app = builder.Build();
 
-        app.UseHttpsRedirection();
-        app.UseStaticFiles();
+// Supported cultures
+var supportedCultures = new[]
+{
+    new CultureInfo("bg-BG"),
+    new CultureInfo("en-US")
+};
 
-        app.UseRouting();
+// Request localization options (default bg-BG)
+var localizationOptions = new RequestLocalizationOptions
+{
+    DefaultRequestCulture = new RequestCulture("bg-BG"),
+    SupportedCultures = supportedCultures,
+    SupportedUICultures = supportedCultures
+};
 
-        app.UseAuthorization();
+// Culture from cookie first, then query string
+localizationOptions.RequestCultureProviders.Clear();
+localizationOptions.RequestCultureProviders.Add(new CookieRequestCultureProvider());
+localizationOptions.RequestCultureProviders.Add(new QueryStringRequestCultureProvider());
 
-        app.MapControllerRoute(
-            name: "default",
-            pattern: "{controller=Home}/{action=Index}/{id?}");
-        app.MapRazorPages();
+  
+app.UseRequestLocalization(localizationOptions);
 
-        app.Run();
-        }
-    }
+app.UseHttpsRedirection();
+app.UseStaticFiles();
+app.UseRouting();
+app.UseAuthorization();
+
+// Default route
+app.MapControllerRoute(
+    name: "default",
+    pattern: "{controller=Home}/{action=Index}/{id?}");
+
+app.Run();

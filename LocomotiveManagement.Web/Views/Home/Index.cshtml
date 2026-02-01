@@ -1,8 +1,15 @@
-﻿@{
-    ViewData["Title"] = "Home Page";
-}
+﻿@using LocomotiveManagement.Web
+@using Microsoft.Extensions.Localization
+@inject IStringLocalizer<SharedResource> L
+
+@{
+    // Localized page title
+    ViewData["Title"] = L["Home_WelcomeTitle"];
+    }
 
 <div class="text-center">
-    <h1 class="display-4">Welcome</h1>
-    <p>Learn about <a href="https://learn.microsoft.com/aspnet/core">building Web apps with ASP.NET Core</a>.</p>
+    <h1 class="display-4">@L["Home_WelcomeTitle"]</h1>
+    <p>@L["Home_WelcomeText"]</p>
+
+    
 </div>

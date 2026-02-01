@@ -1,0 +1,25 @@
+﻿@using Microsoft.AspNetCore.Mvc
+@using Microsoft.AspNetCore.Localization
+
+@{
+    // Build return url from current request
+    var path = Context?.Request?.Path.Value ?? "/";
+    var qs = Context?.Request?.QueryString.Value ?? string.Empty;
+    var returnUrl = path + qs;
+    }
+
+@using (Html.BeginForm("Set", "Culture", FormMethod.Post, new { @class = "d-inline" }))
+    {
+    @Html.AntiForgeryToken()
+    <input type="hidden" name="returnUrl" value="@returnUrl" />
+    <button type="submit" name="culture" value="bg-BG" class="btn btn-link p-0 align-baseline">Български</button>
+    }
+
+<span class="mx-1">|</span>
+
+@using (Html.BeginForm("Set", "Culture", FormMethod.Post, new { @class = "d-inline" }))
+    {
+    @Html.AntiForgeryToken()
+    <input type="hidden" name="returnUrl" value="@returnUrl" />
+    <button type="submit" name="culture" value="en-US" class="btn btn-link p-0 align-baseline">English</button>
+    }
