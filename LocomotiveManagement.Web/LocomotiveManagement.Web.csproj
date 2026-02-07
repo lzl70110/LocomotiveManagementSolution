@@ -23,7 +23,7 @@
 	</ItemGroup>
 
 	<ItemGroup>
-		<ProjectReference Include="..\LocomotiveManagement.Data\LocomotiveManagement.Data.csproj" />
+		<ProjectReference Include="..\Infrastructure\LocomotiveManagement.Infrastructure.csproj" />
 		<ProjectReference Include="..\LocomotiveManagement.Services.Core\LocomotiveManagement.Services.Core.csproj" />
 	</ItemGroup>
 

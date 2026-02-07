@@ -1,0 +1,493 @@
+Folder PATH listing for volume Windows
+Volume serial number is 687D-BB85
+C:.
+|   .gitattributes
+|   .gitignore
+|   cs-files.txt
+|   LICENSE.txt
+|   LocomotiveManagementSolution.sln
+|   LocomotiveManagementSolution.sln.DotSettings.user
+|   project-structure.txt
+|   
++---.github
+|   \---workflows
++---Infrastructure
+|   |   DependencyInjection.cs
+|   |   LocomotiveManagement.Infrastructure.csproj
+|   |   
+|   +---bin
+|   |   \---Debug
+|   |       \---net8.0
+|   \---obj
+|       |   Infrastructure.csproj.nuget.dgspec.json
+|       |   Infrastructure.csproj.nuget.g.props
+|       |   Infrastructure.csproj.nuget.g.targets
+|       |   LocomotiveManagement.Infrastructure.csproj.nuget.dgspec.json
+|       |   LocomotiveManagement.Infrastructure.csproj.nuget.g.props
+|       |   LocomotiveManagement.Infrastructure.csproj.nuget.g.targets
+|       |   project.assets.json
+|       |   project.nuget.cache
+|       |   
+|       \---Debug
+|           \---net8.0
+|               |   .NETCoreApp,Version=v8.0.AssemblyAttributes.cs
+|               |   Infrastructure.AssemblyInfo.cs
+|               |   Infrastructure.AssemblyInfoInputs.cache
+|               |   Infrastructure.assets.cache
+|               |   Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+|               |   Infrastructure.GlobalUsings.g.cs
+|               |   LocomotiveManagement.Infrastructure.AssemblyInfo.cs
+|               |   LocomotiveManagement.Infrastructure.AssemblyInfoInputs.cache
+|               |   LocomotiveManagement.Infrastructure.assets.cache
+|               |   LocomotiveManagement.Infrastructure.csproj.AssemblyReference.cache
+|               |   LocomotiveManagement.Infrastructure.csproj.CoreCompileInputs.cache
+|               |   LocomotiveManagement.Infrastructure.csproj.FileListAbsolute.txt
+|               |   LocomotiveManagement.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+|               |   LocomotiveManagement.Infrastructure.GlobalUsings.g.cs
+|               |   LocomotiveManagement.Infrastructure.sourcelink.json
+|               |   
+|               +---ref
+|               \---refint
++---LocomotiveManagement.Common
+|   |   LocomotiveManagement.Common.csproj
+|   |   
+|   +---bin
+|   |   \---Debug
+|   |       \---net8.0
+|   |               LocomotiveManagement.Common.deps.json
+|   |               LocomotiveManagement.Common.dll
+|   |               LocomotiveManagement.Common.pdb
+|   |               
+|   +---EntityValidation
+|   |       EntityValidationConstants.cs
+|   |       
+|   +---Enums
+|   |       LocomotiveType.cs
+|   |       MeasuringUnits.cs
+|   |       Shift.cs
+|   |       
+|   \---obj
+|       |   LocomotiveManagement.Common.csproj.nuget.dgspec.json
+|       |   LocomotiveManagement.Common.csproj.nuget.g.props
+|       |   LocomotiveManagement.Common.csproj.nuget.g.targets
+|       |   project.assets.json
+|       |   project.nuget.cache
+|       |   
+|       \---Debug
+|           \---net8.0
+|               |   .NETCoreApp,Version=v8.0.AssemblyAttributes.cs
+|               |   LocomotiveManagement.Common.AssemblyInfo.cs
+|               |   LocomotiveManagement.Common.AssemblyInfoInputs.cache
+|               |   LocomotiveManagement.Common.assets.cache
+|               |   LocomotiveManagement.Common.csproj.BuildWithSkipAnalyzers
+|               |   LocomotiveManagement.Common.csproj.CoreCompileInputs.cache
+|               |   LocomotiveManagement.Common.csproj.FileListAbsolute.txt
+|               |   LocomotiveManagement.Common.dll
+|               |   LocomotiveManagement.Common.GeneratedMSBuildEditorConfig.editorconfig
+|               |   LocomotiveManagement.Common.GlobalUsings.g.cs
+|               |   LocomotiveManagement.Common.pdb
+|               |   LocomotiveManagement.Common.sourcelink.json
+|               |   
+|               +---ref
+|               |       LocomotiveManagement.Common.dll
+|               |       
+|               \---refint
+|                       LocomotiveManagement.Common.dll
+|                       
++---LocomotiveManagement.Data
+|   |   AppDbContext.cs
+|   |   EntityValidationConstants.cs
+|   |   LocomotiveManagement.Data.csproj
+|   |   
+|   +---bin
+|   |   \---Debug
+|   |       \---net8.0
+|   |               LocomotiveManagement.Common.dll
+|   |               LocomotiveManagement.Common.pdb
+|   |               LocomotiveManagement.Data.deps.json
+|   |               LocomotiveManagement.Data.dll
+|   |               LocomotiveManagement.Data.Models.dll
+|   |               LocomotiveManagement.Data.Models.pdb
+|   |               LocomotiveManagement.Data.pdb
+|   |               
+|   +---Configuration
+|   |       RepairPlanConfiguration.cs
+|   |       RepairPlanOccurrenceConfiguration.cs
+|   |       
+|   \---obj
+|       |   LocomotiveManagement.Data.csproj.nuget.dgspec.json
+|       |   LocomotiveManagement.Data.csproj.nuget.g.props
+|       |   LocomotiveManagement.Data.csproj.nuget.g.targets
+|       |   project.assets.json
+|       |   project.nuget.cache
+|       |   
+|       \---Debug
+|           \---net8.0
+|               |   .NETCoreApp,Version=v8.0.AssemblyAttributes.cs
+|               |   Locomoti.D24DD687.Up2Date
+|               |   LocomotiveManagement.Data.AssemblyInfo.cs
+|               |   LocomotiveManagement.Data.AssemblyInfoInputs.cache
+|               |   LocomotiveManagement.Data.assets.cache
+|               |   LocomotiveManagement.Data.csproj.AssemblyReference.cache
+|               |   LocomotiveManagement.Data.csproj.BuildWithSkipAnalyzers
+|               |   LocomotiveManagement.Data.csproj.CoreCompileInputs.cache
+|               |   LocomotiveManagement.Data.csproj.FileListAbsolute.txt
+|               |   LocomotiveManagement.Data.dll
+|               |   LocomotiveManagement.Data.GeneratedMSBuildEditorConfig.editorconfig
+|               |   LocomotiveManagement.Data.GlobalUsings.g.cs
+|               |   LocomotiveManagement.Data.pdb
+|               |   LocomotiveManagement.Data.sourcelink.json
+|               |   
+|               +---ref
+|               |       LocomotiveManagement.Data.dll
+|               |       
+|               \---refint
+|                       LocomotiveManagement.Data.dll
+|                       
++---LocomotiveManagement.Data.Models
+|   |   LocomotiveManagement.Data.Models.csproj
+|   |   
+|   +---bin
+|   |   \---Debug
+|   |       \---net8.0
+|   |               LocomotiveManagement.Common.dll
+|   |               LocomotiveManagement.Common.pdb
+|   |               LocomotiveManagement.Data.Models.deps.json
+|   |               LocomotiveManagement.Data.Models.dll
+|   |               LocomotiveManagement.Data.Models.pdb
+|   |               
+|   +---Entities
+|   |   |   Locomotive.cs
+|   |   |   OnDemandRepair.cs
+|   |   |   RecurrencePattern.cs
+|   |   |   RepairPlan.cs
+|   |   |   RepairPlanOccurrence.cs
+|   |   |   ShiftWork.cs
+|   |   |   
+|   |   \---Interface
+|   |           IRepair.cs
+|   |           IWorkRecord.cs
+|   |           
+|   \---obj
+|       |   LocomotiveManagement.Data.Models.csproj.nuget.dgspec.json
+|       |   LocomotiveManagement.Data.Models.csproj.nuget.g.props
+|       |   LocomotiveManagement.Data.Models.csproj.nuget.g.targets
+|       |   project.assets.json
+|       |   project.nuget.cache
+|       |   
+|       \---Debug
+|           \---net8.0
+|               |   .NETCoreApp,Version=v8.0.AssemblyAttributes.cs
+|               |   Locomoti.5785F482.Up2Date
+|               |   LocomotiveManagement.Data.Models.AssemblyInfo.cs
+|               |   LocomotiveManagement.Data.Models.AssemblyInfoInputs.cache
+|               |   LocomotiveManagement.Data.Models.assets.cache
+|               |   LocomotiveManagement.Data.Models.csproj.AssemblyReference.cache
+|               |   LocomotiveManagement.Data.Models.csproj.BuildWithSkipAnalyzers
+|               |   LocomotiveManagement.Data.Models.csproj.CoreCompileInputs.cache
+|               |   LocomotiveManagement.Data.Models.csproj.FileListAbsolute.txt
+|               |   LocomotiveManagement.Data.Models.dll
+|               |   LocomotiveManagement.Data.Models.GeneratedMSBuildEditorConfig.editorconfig
+|               |   LocomotiveManagement.Data.Models.GlobalUsings.g.cs
+|               |   LocomotiveManagement.Data.Models.pdb
+|               |   LocomotiveManagement.Data.Models.sourcelink.json
+|               |   
+|               +---ref
+|               |       LocomotiveManagement.Data.Models.dll
+|               |       
+|               \---refint
+|                       LocomotiveManagement.Data.Models.dll
+|                       
++---LocomotiveManagement.Services.Core
+|   |   LocomotiveManagement.Services.Core.csproj
+|   |   RepairPlanService.cs
+|   |   RepairPlanValidator.cs
+|   |   
+|   +---bin
+|   |   \---Debug
+|   |       \---net8.0
+|   +---Contracts
+|   |   |   IRepairPlanService.cs
+|   |   |   
+|   |   \---Validation
+|   |           IRepairPlanValidator.cs
+|   |           
+|   +---Models
+|   |       RepairPlanModels.cs
+|   |       
+|   \---obj
+|       |   LocomotiveManagement.Services.Core.csproj.nuget.dgspec.json
+|       |   LocomotiveManagement.Services.Core.csproj.nuget.g.props
+|       |   LocomotiveManagement.Services.Core.csproj.nuget.g.targets
+|       |   project.assets.json
+|       |   project.nuget.cache
+|       |   
+|       \---Debug
+|           \---net8.0
+|               |   .NETCoreApp,Version=v8.0.AssemblyAttributes.cs
+|               |   LocomotiveManagement.Services.Core.AssemblyInfo.cs
+|               |   LocomotiveManagement.Services.Core.AssemblyInfoInputs.cache
+|               |   LocomotiveManagement.Services.Core.assets.cache
+|               |   LocomotiveManagement.Services.Core.csproj.AssemblyReference.cache
+|               |   LocomotiveManagement.Services.Core.csproj.BuildWithSkipAnalyzers
+|               |   LocomotiveManagement.Services.Core.csproj.CoreCompileInputs.cache
+|               |   LocomotiveManagement.Services.Core.csproj.FileListAbsolute.txt
+|               |   LocomotiveManagement.Services.Core.GeneratedMSBuildEditorConfig.editorconfig
+|               |   LocomotiveManagement.Services.Core.GlobalUsings.g.cs
+|               |   LocomotiveManagement.Services.Core.sourcelink.json
+|               |   
+|               +---ref
+|               \---refint
++---LocomotiveManagement.ViewModels
+|   |   LocomotiveManagement.ViewModels.csproj
+|   |   
+|   +---bin
+|   |   \---Debug
+|   |       \---net8.0
+|   |               LocomotiveManagement.Common.dll
+|   |               LocomotiveManagement.Common.pdb
+|   |               LocomotiveManagement.ViewModels.deps.json
+|   |               LocomotiveManagement.ViewModels.dll
+|   |               LocomotiveManagement.ViewModels.pdb
+|   |               
+|   \---obj
+|       |   LocomotiveManagement.ViewModels.csproj.nuget.dgspec.json
+|       |   LocomotiveManagement.ViewModels.csproj.nuget.g.props
+|       |   LocomotiveManagement.ViewModels.csproj.nuget.g.targets
+|       |   project.assets.json
+|       |   project.nuget.cache
+|       |   
+|       \---Debug
+|           \---net8.0
+|               |   .NETCoreApp,Version=v8.0.AssemblyAttributes.cs
+|               |   Locomoti.637788A1.Up2Date
+|               |   LocomotiveManagement.ViewModels.AssemblyInfo.cs
+|               |   LocomotiveManagement.ViewModels.AssemblyInfoInputs.cache
+|               |   LocomotiveManagement.ViewModels.assets.cache
+|               |   LocomotiveManagement.ViewModels.csproj.AssemblyReference.cache
+|               |   LocomotiveManagement.ViewModels.csproj.CoreCompileInputs.cache
+|               |   LocomotiveManagement.ViewModels.csproj.FileListAbsolute.txt
+|               |   LocomotiveManagement.ViewModels.dll
+|               |   LocomotiveManagement.ViewModels.GeneratedMSBuildEditorConfig.editorconfig
+|               |   LocomotiveManagement.ViewModels.GlobalUsings.g.cs
+|               |   LocomotiveManagement.ViewModels.pdb
+|               |   LocomotiveManagement.ViewModels.sourcelink.json
+|               |   
+|               +---ref
+|               |       LocomotiveManagement.ViewModels.dll
+|               |       
+|               \---refint
+|                       LocomotiveManagement.ViewModels.dll
+|                       
+\---LocomotiveManagement.Web
+    |   appsettings.Development.json
+    |   appsettings.json
+    |   LocomotiveManagement.Web.csproj
+    |   LocomotiveManagement.Web.csproj.user
+    |   Program.cs
+    |   
+    +---Areas
+    |   \---Identity
+    |       \---Pages
+    |               _ViewStart.cshtml
+    |               
+    +---bin
+    |   \---Debug
+    |       \---net8.0
+    |           +---bg-BG
+    |           +---cs
+    |           +---de
+    |           +---en-US
+    |           +---es
+    |           +---fr
+    |           +---it
+    |           +---ja
+    |           +---ko
+    |           +---pl
+    |           +---pt-BR
+    |           +---ru
+    |           +---runtimes
+    |           |   +---unix
+    |           |   |   \---lib
+    |           |   |       \---net6.0
+    |           |   +---win
+    |           |   |   \---lib
+    |           |   |       \---net6.0
+    |           |   +---win-arm
+    |           |   |   \---native
+    |           |   +---win-arm64
+    |           |   |   \---native
+    |           |   +---win-x64
+    |           |   |   \---native
+    |           |   \---win-x86
+    |           |       \---native
+    |           +---tr
+    |           +---zh-Hans
+    |           \---zh-Hant
+    +---Controllers
+    |       CultureController.cs
+    |       DiagController.cs
+    |       HomeController.cs
+    |       
+    +---Models
+    |       ErrorViewModel.cs
+    |       
+    +---obj
+    |   |   LocomotiveManagement.Web.csproj.nuget.dgspec.json
+    |   |   LocomotiveManagement.Web.csproj.nuget.g.props
+    |   |   LocomotiveManagement.Web.csproj.nuget.g.targets
+    |   |   project.assets.json
+    |   |   project.nuget.cache
+    |   |   
+    |   \---Debug
+    |       \---net8.0
+    |           |   .NETCoreApp,Version=v8.0.AssemblyAttributes.cs
+    |           |   ApiEndpoints.json
+    |           |   apphost.exe
+    |           |   LocomotiveManagement.Web.AssemblyInfo.cs
+    |           |   LocomotiveManagement.Web.AssemblyInfoInputs.cache
+    |           |   LocomotiveManagement.Web.assets.cache
+    |           |   LocomotiveManagement.Web.csproj.AssemblyReference.cache
+    |           |   LocomotiveManagement.Web.csproj.BuildWithSkipAnalyzers
+    |           |   LocomotiveManagement.Web.csproj.CoreCompileInputs.cache
+    |           |   LocomotiveManagement.Web.csproj.FileListAbsolute.txt
+    |           |   LocomotiveManagement.Web.csproj.GenerateResource.cache
+    |           |   LocomotiveManagement.Web.GeneratedMSBuildEditorConfig.editorconfig
+    |           |   LocomotiveManagement.Web.GlobalUsings.g.cs
+    |           |   LocomotiveManagement.Web.MvcApplicationPartsAssemblyInfo.cache
+    |           |   LocomotiveManagement.Web.RazorAssemblyInfo.cache
+    |           |   LocomotiveManagement.Web.RazorAssemblyInfo.cs
+    |           |   LocomotiveManagement.Web.SharedResource.bg-BG.resources
+    |           |   LocomotiveManagement.Web.SharedResource.en-US.resources
+    |           |   LocomotiveManagement.Web.SharedResource.resources
+    |           |   LocomotiveManagement.Web.sourcelink.json
+    |           |   rpswa.dswa.cache.json
+    |           |   staticwebassets.references.upToDateCheck.txt
+    |           |   staticwebassets.removed.txt
+    |           |   
+    |           +---bg-BG
+    |           +---en-US
+    |           +---ref
+    |           +---refint
+    |           +---scopedcss
+    |           |   +---bundle
+    |           |   +---projectbundle
+    |           |   \---Views
+    |           |       \---Shared
+    |           \---staticwebassets
+    +---Properties
+    |       launchSettings.json
+    |       serviceDependencies.json
+    |       serviceDependencies.local.json
+    |       serviceDependencies.local.json.user
+    |       
+    +---Resources
+    |       SharedResource.bg-BG.resx
+    |       SharedResource.cs
+    |       SharedResource.en-US.resx
+    |       SharedResource.resx
+    |       
+    +---Views
+    |   |   _ViewImports.cshtml
+    |   |   _ViewStart.cshtml
+    |   |   
+    |   +---Home
+    |   |       Index.cshtml
+    |   |       
+    |   \---Shared
+    |           Error.cshtml
+    |           _LanguageSwitcher.cshtml
+    |           _Layout.cshtml
+    |           _Layout.cshtml.css
+    |           _LoginPartial.cshtml
+    |           _ValidationScriptsPartial.cshtml
+    |           
+    \---wwwroot
+        |   favicon.ico
+        |   
+        +---css
+        |       site.css
+        |       
+        +---images
+        |   \---flags
+        |           bg.svg
+        |           gb.svg
+        |           
+        +---js
+        |       site.js
+        |       
+        \---lib
+            +---bootstrap
+            |   |   LICENSE
+            |   |   
+            |   \---dist
+            |       +---css
+            |       |       bootstrap-grid.css
+            |       |       bootstrap-grid.css.map
+            |       |       bootstrap-grid.min.css
+            |       |       bootstrap-grid.min.css.map
+            |       |       bootstrap-grid.rtl.css
+            |       |       bootstrap-grid.rtl.css.map
+            |       |       bootstrap-grid.rtl.min.css
+            |       |       bootstrap-grid.rtl.min.css.map
+            |       |       bootstrap-reboot.css
+            |       |       bootstrap-reboot.css.map
+            |       |       bootstrap-reboot.min.css
+            |       |       bootstrap-reboot.min.css.map
+            |       |       bootstrap-reboot.rtl.css
+            |       |       bootstrap-reboot.rtl.css.map
+            |       |       bootstrap-reboot.rtl.min.css
+            |       |       bootstrap-reboot.rtl.min.css.map
+            |       |       bootstrap-utilities.css
+            |       |       bootstrap-utilities.css.map
+            |       |       bootstrap-utilities.min.css
+            |       |       bootstrap-utilities.min.css.map
+            |       |       bootstrap-utilities.rtl.css
+            |       |       bootstrap-utilities.rtl.css.map
+            |       |       bootstrap-utilities.rtl.min.css
+            |       |       bootstrap-utilities.rtl.min.css.map
+            |       |       bootstrap.css
+            |       |       bootstrap.css.map
+            |       |       bootstrap.min.css
+            |       |       bootstrap.min.css.map
+            |       |       bootstrap.rtl.css
+            |       |       bootstrap.rtl.css.map
+            |       |       bootstrap.rtl.min.css
+            |       |       bootstrap.rtl.min.css.map
+            |       |       
+            |       \---js
+            |               bootstrap.bundle.js
+            |               bootstrap.bundle.js.map
+            |               bootstrap.bundle.min.js
+            |               bootstrap.bundle.min.js.map
+            |               bootstrap.esm.js
+            |               bootstrap.esm.js.map
+            |               bootstrap.esm.min.js
+            |               bootstrap.esm.min.js.map
+            |               bootstrap.js
+            |               bootstrap.js.map
+            |               bootstrap.min.js
+            |               bootstrap.min.js.map
+            |               
+            +---jquery
+            |   |   LICENSE.txt
+            |   |   
+            |   \---dist
+            |           jquery.js
+            |           jquery.min.js
+            |           jquery.min.map
+            |           
+            +---jquery-validation
+            |   |   LICENSE.md
+            |   |   
+            |   \---dist
+            |           additional-methods.js
+            |           additional-methods.min.js
+            |           jquery.validate.js
+            |           jquery.validate.min.js
+            |           
+            \---jquery-validation-unobtrusive
+                    jquery.validate.unobtrusive.js
+                    jquery.validate.unobtrusive.min.js
+                    LICENSE.txt
+                    

@@ -1,7 +1,17 @@
 ﻿using Microsoft.AspNetCore.Localization;
 using System.Globalization;
+using LocomotiveManagement.Data;
+using Microsoft.EntityFrameworkCore;
 
 var builder = WebApplication.CreateBuilder(args);
+
+string connectionString = builder.Configuration.GetConnectionString("DefaultConnection") ?? throw new InvalidOperationException("Connection string 'DefaultConnection' not found.");
+
+builder.Services
+    .AddDbContext<AppDbContext>(options =>
+    {
+        options.UseSqlServer(connectionString);
+    });
 
 // Enable localization services (resources are embedded; no ResourcesPath needed)
 builder.Services.AddLocalization();

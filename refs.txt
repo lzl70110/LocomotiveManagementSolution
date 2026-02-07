@@ -1,0 +1,38 @@
+﻿==== C:\Users\Lyubomir\Documents\C#\ASP.NET\Projects\LocomotiveManagementSolution\Infrastructure\LocomotiveManagement.Infrastructure.csproj
+Project reference(s)
+--------------------
+..\LocomotiveManagement.Data\LocomotiveManagement.Data.csproj
+..\LocomotiveManagement.Services.Core\LocomotiveManagement.Services.Core.csproj
+
+==== C:\Users\Lyubomir\Documents\C#\ASP.NET\Projects\LocomotiveManagementSolution\LocomotiveManagement.Common\LocomotiveManagement.Common.csproj
+There are no Project to Project references in project C:\Users\Lyubomir\Documents\C#\ASP.NET\Projects\LocomotiveManagementSolution\LocomotiveManagement.Common\LocomotiveManagement.Common.csproj.
+
+==== C:\Users\Lyubomir\Documents\C#\ASP.NET\Projects\LocomotiveManagementSolution\LocomotiveManagement.Data\LocomotiveManagement.Data.csproj
+Project reference(s)
+--------------------
+..\LocomotiveManagement.Common\LocomotiveManagement.Common.csproj
+..\LocomotiveManagement.Data.Models\LocomotiveManagement.Data.Models.csproj
+
+==== C:\Users\Lyubomir\Documents\C#\ASP.NET\Projects\LocomotiveManagementSolution\LocomotiveManagement.Data.Models\LocomotiveManagement.Data.Models.csproj
+Project reference(s)
+--------------------
+..\LocomotiveManagement.Common\LocomotiveManagement.Common.csproj
+
+==== C:\Users\Lyubomir\Documents\C#\ASP.NET\Projects\LocomotiveManagementSolution\LocomotiveManagement.Services.Core\LocomotiveManagement.Services.Core.csproj
+Project reference(s)
+--------------------
+..\LocomotiveManagement.Common\LocomotiveManagement.Common.csproj
+..\LocomotiveManagement.Data.Models\LocomotiveManagement.Data.Models.csproj
+..\LocomotiveManagement.Data\LocomotiveManagement.Data.csproj
+
+==== C:\Users\Lyubomir\Documents\C#\ASP.NET\Projects\LocomotiveManagementSolution\LocomotiveManagement.ViewModels\LocomotiveManagement.ViewModels.csproj
+Project reference(s)
+--------------------
+..\LocomotiveManagement.Common\LocomotiveManagement.Common.csproj
+
+==== C:\Users\Lyubomir\Documents\C#\ASP.NET\Projects\LocomotiveManagementSolution\LocomotiveManagement.Web\LocomotiveManagement.Web.csproj
+Project reference(s)
+--------------------
+..\Infrastructure\LocomotiveManagement.Infrastructure.csproj
+..\LocomotiveManagement.Services.Core\LocomotiveManagement.Services.Core.csproj
+
