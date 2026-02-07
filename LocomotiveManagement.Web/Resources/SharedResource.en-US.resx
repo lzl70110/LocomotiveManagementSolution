@@ -150,4 +150,7 @@
   <data name="ShiftWork.ReceiveMustBePositive" xml:space="preserve">
     <value>Amount received must be positive.</value>
   </data>
+  <data name="Seed_Locomotives_Done" xml:space="preserve">
+    <value>Locomotive seed finished. Added: :{0}</value>
+  </data>
 </root>

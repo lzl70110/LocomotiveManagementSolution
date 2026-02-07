@@ -13,6 +13,7 @@ namespace LocomotiveManagement.Data
             : base(options) { }
 
         // DbSets
+        public virtual DbSet<NationalHoliday> NationalHolidays => Set<NationalHoliday>();
         public virtual DbSet<Locomotive> Locomotives => Set<Locomotive>();
         public virtual DbSet<ShiftWork> ShiftWorks => Set<ShiftWork>();
         public virtual DbSet<BandageMeasurement> BandageMeasurements => Set<BandageMeasurement>();

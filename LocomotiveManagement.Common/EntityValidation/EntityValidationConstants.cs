@@ -22,6 +22,7 @@ namespace LocomotiveManagement.Common.EntityValidation
             public const int MaxInterPlannedRepairPeriod = 40;
 
             public const int CreatedByMaxLength = 25;
+            public const int CommentMaxLength = 1000;
             }
 
 

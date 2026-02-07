@@ -32,6 +32,8 @@ public class Locomotive
     public DateTime CreatedOn { get; set; }  
 
     public bool IsDeleted { get; set; } = false;
+    [StringLength(CommentMaxLength)]
+    public string? Comment { get; set; } = string.Empty;
 
     public virtual ICollection<ShiftWork> ShiftWorks { get; set; } =
         new HashSet<ShiftWork>();

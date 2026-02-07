@@ -19,6 +19,8 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "LocomotiveManagement.Web", 
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "LocomotiveManagement.Infrastructure", "Infrastructure\LocomotiveManagement.Infrastructure.csproj", "{E23FDC07-130A-45BB-B305-18CD2B62DB08}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "LocomotiveManagement.Services", "LocomotiveManagement.Services\LocomotiveManagement.Services.csproj", "{287EFE5E-E04C-4730-A9A3-CF8DC92C9BF7}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -53,6 +55,10 @@ Global
 		{E23FDC07-130A-45BB-B305-18CD2B62DB08}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{E23FDC07-130A-45BB-B305-18CD2B62DB08}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{E23FDC07-130A-45BB-B305-18CD2B62DB08}.Release|Any CPU.Build.0 = Release|Any CPU
+		{287EFE5E-E04C-4730-A9A3-CF8DC92C9BF7}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{287EFE5E-E04C-4730-A9A3-CF8DC92C9BF7}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{287EFE5E-E04C-4730-A9A3-CF8DC92C9BF7}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{287EFE5E-E04C-4730-A9A3-CF8DC92C9BF7}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
@@ -64,6 +70,8 @@ Global
 		{CC1DA226-5343-45B6-85DD-136704E7FCAB} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
 		{FBDCEBEE-F09D-4A2C-BB1C-15956A3A8A0C} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
 		{590D2CBA-D322-4EA4-8FA7-8AFE699BC56B} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+		{E23FDC07-130A-45BB-B305-18CD2B62DB08} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+		{287EFE5E-E04C-4730-A9A3-CF8DC92C9BF7} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
 	EndGlobalSection
 	GlobalSection(ExtensibilityGlobals) = postSolution
 		SolutionGuid = {FC55D1E3-2EA0-4794-B890-DCE3AF67094A}
